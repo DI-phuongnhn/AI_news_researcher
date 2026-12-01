@@ -1,10 +1,25 @@
 {
-  "timestamp": "2026-11-28T08:18:16.454143",
-  "keywords": "EN: [Claude 3.5 Sonnet, DeepSeek-V2, Mixtral 8x22B, Llama 3.1, RAG pipelines, LangGraph, CrewAI, n8n automation, Browser automation, Computer-use agents, Code generation agents, Multi-agent systems, O3-mini, Project Glasswing, AI security provenance, Fine-tuning techniques, Model quantization, Local LLM deployments, Solo-agent workflows, Agentic task planning, Personalized AI assistants]\nJP: [Claude 3.5 Sonnet, DeepSeek-V2, Mixtral 8x22B, Llama 3.1, RAGパイプライン, LangGraph, CrewAI, n8n自動化, ブラウザ自動化, PC利用エージェント, コード生成エージェント, マルチエージェントシステム, O3-mini, Project Glasswing, AIセキュリティ来歴, ファインチューニング技術, モデル量子化, ローカルLLM展開, ソロエージェントワークフロー, エージェントタスク計画, パーソナルAIアシスタント]\nBUSINESS: [Anthropic Claude 3.5 Sonnet release, Meta Llama 3.1 availability, Mistral AI Mixtral 8x22B launch, Hugging Face open-source model releases, Google Project Glasswing for AI security, Microsoft Copilot integrations, NVIDIA AI platform updates, Startup funding for agentic workflow tools, Enterprise adoption of AI assistants, Open-source orchestration tool partnerships (e.g., LangGraph, CrewAI)]",
-  "reports": [],
+  "timestamp": "2026-12-01T16:27:54.881558",
+  "keywords": "EN: [agentic web, AI, enterprise, digital experience, personalization, brand, customer journey, AI safety, standards, control]\nVN: [agentic web, AI, doanh nghiệp, trải nghiệm số, cá nhân hóa, thương hiệu, hành trình khách hàng, an toàn AI, tiêu chuẩn, kiểm soát]\nMODELS: [OpenAI]\nBUSINESS: [launch, proposal]",
+  "reports": [
+    {
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Netomi ra mắt Agentic Digital Experience Studio, ứng dụng AI của OpenAI để cá nhân hóa trải nghiệm số cho doanh nghiệp. Công cụ này cho phép định hình thế giới số của thương hiệu theo hành trình khám phá của từng khách hàng, mang lại lợi ích giá trị kinh doanh vượt trội.",
+      "date": "2026-11-30T08:00:00"
+    },
+    {
+      "title": "People must remain in control of the future",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI đề xuất các tiêu chuẩn an toàn AI chung nhằm đảm bảo con người luôn kiểm soát được tương lai khi AI ngày càng mạnh mẽ hơn.",
+      "date": "2026-11-30T00:00:00"
+    }
+  ],
   "debug_stats": {
-    "raw_total": 1928,
+    "raw_total": 1433,
     "duplicates": 0,
-    "final": 0
+    "final": 2
   }
 }
