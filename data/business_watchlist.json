@@ -1,11 +1,5 @@
 {
   "entities": [
-    "iFood scales AI Coding Agents",
-    "Clay integrates Codex and ChatGPT",
-    "Meta Llama 3.1 availability",
-    "Mistral AI Mixtral 8x22B launch",
-    "Hugging Face open-source model releases",
-    "Google Project Glasswing for AI security",
     "Microsoft Copilot integrations",
     "NVIDIA AI platform updates",
     "Startup funding for agentic workflow tools",
@@ -29,6 +23,12 @@
     "Vector database company IPOs",
     "RAG platform integrations",
     "launch",
-    "proposal"
+    "proposal",
+    "Microsoft-Anthropic Partnership",
+    "Together AI Series C",
+    "Nvidia Blackwell Launch",
+    "OpenAI Sora Announcement",
+    "Google Gemini 1.5 Pro Integration",
+    "**"
   ]
 }

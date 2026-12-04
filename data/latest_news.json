@@ -1,25 +1,81 @@
 {
-  "timestamp": "2026-12-01T16:27:54.881558",
-  "keywords": "EN: [agentic web, AI, enterprise, digital experience, personalization, brand, customer journey, AI safety, standards, control]\nVN: [agentic web, AI, doanh nghiệp, trải nghiệm số, cá nhân hóa, thương hiệu, hành trình khách hàng, an toàn AI, tiêu chuẩn, kiểm soát]\nMODELS: [OpenAI]\nBUSINESS: [launch, proposal]",
+  "timestamp": "2026-12-04T01:21:41.381256",
+  "keywords": "Here's the breakdown of the keywords, AI model names, and business/partnership events from the provided news summaries:\n\n**EN:**\n[AI alignment, cybersecurity, business intelligence, legal knowledge, frontier intelligence, code review, security vulnerability, software testing, AI agents, post-quantum cryptography]\n\n**VN:**\n[căn chỉnh AI, an ninh mạng, tình báo kinh doanh, kiến thức pháp lý, trí tuệ tiên phong, xem xét mã nguồn, lỗ hổng bảo mật, kiểm thử phần mềm, AI agent, mật mã hậu lượng tử]\n\n**MODELS:**\n[NightFalcon, GPT-6.2 Sol, GPT-6 Luna, OpenAI Daybreak]\n\n**BUSINESS:**\n[Intuit and OpenAI build NightFalcon, Pillsbury is rethinking access to its collective legal knowledge, OpenAI and Salesforce expand partnership, Joint statement on transition to post-quantum cryptography, How GoDaddy brings OpenAI Daybreak into everyday security work, Momentic builds software tests that adapt as products change, OpenAI and AWS expand partnership at re:Invent]",
   "reports": [
     {
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "title": "How we measure alignment",
+      "link": "https://openai.com/index/how-we-measure-alignment",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Netomi ra mắt Agentic Digital Experience Studio, ứng dụng AI của OpenAI để cá nhân hóa trải nghiệm số cho doanh nghiệp. Công cụ này cho phép định hình thế giới số của thương hiệu theo hành trình khám phá của từng khách hàng, mang lại lợi ích giá trị kinh doanh vượt trội.",
-      "date": "2026-11-30T08:00:00"
+      "summary_vn": "OpenAI giới thiệu các phương pháp đánh giá sự căn chỉnh của AI, bao gồm đánh giá tĩnh, giám sát trong quá trình huấn luyện và triển khai, cùng với kiểm tra đối kháng. Mỗi phương pháp đều có những ưu và nhược điểm riêng trong việc đo lường sự an toàn và tin cậy của mô hình.",
+      "date": "2026-12-03T12:00:00"
     },
     {
-      "title": "People must remain in control of the future",
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "link": "https://openai.com/business/customer-stories/intuit",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI đề xuất các tiêu chuẩn an toàn AI chung nhằm đảm bảo con người luôn kiểm soát được tương lai khi AI ngày càng mạnh mẽ hơn.",
-      "date": "2026-11-30T00:00:00"
+      "summary_vn": "Intuit và OpenAI hợp tác phát triển NightFalcon, một giải pháp tích hợp kiến thức nghiệp vụ của Intuit với năng lực an ninh mạng của OpenAI. Công cụ này tự động hóa quá trình điều tra và hướng dẫn khắc phục các lỗ hổng bảo mật trong các quy trình phức tạp.",
+      "date": "2026-12-03T14:00:00"
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "link": "https://openai.com/business/customer-stories/pillsbury",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Pillsbury đang khám phá cách AI có thể hỗ trợ luật sư truy cập và sử dụng kho kiến thức pháp lý đồ sộ của công ty. Giải pháp này giúp tận dụng các vụ việc trong quá khứ mà vẫn giữ vai trò phán đoán pháp lý cốt lõi thuộc về con người.",
+      "date": "2026-12-03T08:00:00"
+    },
+    {
+      "title": "The demand for frontier intelligence",
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Nghiên cứu của OpenAI Economic Research cho thấy nhu cầu về các mô hình AI tiên tiến (frontier intelligence) đang gia tăng trong môi trường doanh nghiệp. Mức độ sử dụng các mô hình này thay đổi tùy thuộc vào vai trò và khả năng của người dùng.",
+      "date": "2026-12-02T20:00:00"
+    },
+    {
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "CIO của Leave a Nest, George Yoshida, chia sẻ cách \"dot\" (có thể là một công cụ hoặc tính năng AI cá nhân) đã giúp ông phát hiện lỗi sai trên slide thuyết trình ngay trước hội thảo. \"Dot\" cũng hỗ trợ ông xử lý các yêu cầu IT qua Slack một cách hiệu quả.",
+      "date": "2026-12-02T20:00:00"
+    },
+    {
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI và Salesforce mở rộng hợp tác, tích hợp các quy trình làm việc (workflows) của Salesforce vào ChatGPT và các nền tảng khác. Việc này cho phép tự động hóa các tác vụ trong hoạt động bán hàng, marketing và doanh thu, nâng cao hiệu quả kinh doanh thông qua ứng dụng AI.",
+      "date": "2026-12-02T01:05:00"
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Nhiều công ty công nghệ lớn như Amazon, Anthropic, Apple, Google, Microsoft, OpenAI và Oracle ủng hộ việc đẩy nhanh áp dụng các tiêu chuẩn mật mã hậu lượng tử (post-quantum cryptography) của NIST. Mục tiêu là tăng cường an ninh mạng trước sự phát triển của máy tính lượng tử.",
+      "date": "2026-12-02T08:00:00"
+    },
+    {
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "GoDaddy ứng dụng OpenAI Daybreak vào công tác an ninh mạng hàng ngày, giúp tăng tốc độ xem xét mã nguồn (code review) và phân loại lỗ hổng bảo mật. Giải pháp này còn củng cố hoạt động red teaming và tích hợp kiểm thử bảo mật vào quá trình phát triển sản phẩm, nâng cao khả năng phòng thủ.",
+      "date": "2026-12-02T00:00:00"
+    },
+    {
+      "title": "Momentic builds software tests that adapt as products change",
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Momentic sử dụng các AI agent chạy trên GPT-6.2 Sol và GPT-6 Luna để tự động hóa kiểm thử phần mềm. Các agent này có khả năng điều chỉnh quy trình kiểm thử, phát hiện lỗi (bug-bash), chẩn đoán sự cố, giải phóng kỹ sư để tập trung vào phát triển tính năng mới.",
+      "date": "2026-12-02T00:00:00"
+    },
+    {
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI và AWS tăng cường hợp tác nhằm hỗ trợ doanh nghiệp củng cố hệ thống phòng thủ an ninh mạng và triển khai AI vào sản xuất. Sự hợp tác này cho phép các tổ chức tận dụng sức mạnh của AI để bảo vệ dữ liệu và tối ưu hóa hoạt động kinh doanh.",
+      "date": "2026-12-01T16:30:00"
     }
   ],
   "debug_stats": {
-    "raw_total": 1433,
+    "raw_total": 1444,
     "duplicates": 0,
-    "final": 2
+    "final": 10
   }
 }
