@@ -1,9 +1,5 @@
 {
   "entities": [
-    "Microsoft Copilot integrations",
-    "NVIDIA AI platform updates",
-    "Startup funding for agentic workflow tools",
-    "Enterprise adoption of AI assistants",
     "Open-source orchestration tool partnerships (e.g.",
     "LangGraph",
     "CrewAI)",
@@ -29,6 +25,10 @@
     "Nvidia Blackwell Launch",
     "OpenAI Sora Announcement",
     "Google Gemini 1.5 Pro Integration",
-    "**"
+    "**",
+    "Expanding AI access",
+    "Reducing costs",
+    "Accelerating work completion",
+    "Building internal AI platform"
   ]
 }
