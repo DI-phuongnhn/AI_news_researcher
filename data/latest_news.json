@@ -1,25 +1,10 @@
 {
-  "timestamp": "2026-12-05T08:14:33.341462",
-  "keywords": "EN: [AI, ChatGPT Enterprise, Public sector, California, Cost reduction, AI adoption, Information retrieval, Meeting preparation, Internal AI platform, Workflow automation]\nVN: [AI, ChatGPT Enterprise, Khu vực công, California, Giảm chi phí, Áp dụng AI, Tìm kiếm thông tin, Chuẩn bị họp, Nền tảng AI nội bộ, Tự động hóa quy trình làm việc]\nMODELS: [ChatGPT Enterprise, Codex]\nBUSINESS: [Expanding AI access, Reducing costs, Accelerating work completion, Building internal AI platform]",
-  "reports": [
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI mở rộng quyền truy cập ChatGPT Enterprise cho các cơ quan công quyền California, giảm chi phí đáng kể cho người dùng. Ưu đãi này nhằm thúc đẩy việc áp dụng AI trong khu vực công, giúp nâng cao hiệu quả hoạt động thông qua các công cụ AI mạnh mẽ.",
-      "date": "2026-12-04T16:00:00"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "Sierra đã ứng dụng Codex để xây dựng một nền tảng AI nội bộ, rút ngắn thời gian hoàn thành công việc từ 3 tháng xuống còn 2 ngày. Nền tảng này hỗ trợ nhân viên tìm kiếm thông tin, chuẩn bị họp và phát triển code, cho thấy khả năng tăng tốc quy trình làm việc hiệu quả.",
-      "date": "2026-12-04T00:00:00"
-    }
-  ],
+  "timestamp": "2026-12-08T11:08:57.315382",
+  "keywords": "EN: [Agent Orchestration, LangGraph, CrewAI, AutoGen, Claude Opus, DeepSeek Coder, Phi-3, Mistral Large, ReAct pattern, Tool Use, Function Calling, Browser Automation, Computer Interaction, Multi-agent Systems, RAG optimization, Vector Databases, Knowledge Graphs, AI Agents, Solo Agents, Workflow Automation, Code Generation, Unit Testing, Test Generation, AI Cybersecurity, Provenance Tracking, Secure AI Builds, Data Privacy, Federated Learning]\nJP: [エージェントオーケストレーション, LangGraph, CrewAI, AutoGen, Claude Opus, DeepSeek Coder, Phi-3, Mistral Large, ReActパターン, ツール使用, 関数呼び出し, ブラウザ自動化, コンピュータ操作, マルチエージェントシステム, RAG最適化, ベクトルデータベース, ナレッジグラフ, AIエージェント, ソロエージェント, ワークフロー自動化, コード生成, 単体テスト, テスト生成, AIサイバーセキュリティ, プロバナンス追跡, セキュアAIビルド, データプライバシー, 連合学習]\nBUSINESS: [Microsoft-Anthropic deal, Google-Mistral partnership, Nvidia AI Foundry, HuggingFace Ecosystem expansion, OpenAI enterprise adoption, Anthropic Claude 3.5 Sonnet release, Meta Llama 3 availability, Cohere enterprise solutions, Together AI funding, Perplexity AI search integration, Databricks AI platform, AWS AI services, Azure AI services, Pinecone Series B, Weaviate Series A, LangChain Community growth, AutoGen enterprise support, Flowise enterprise features, Dify enterprise adoption, Humanloop Series B]",
+  "reports": [],
   "debug_stats": {
-    "raw_total": 1446,
-    "duplicates": 5,
-    "final": 2
+    "raw_total": 1447,
+    "duplicates": 0,
+    "final": 0
   }
 }
