@@ -1,10 +1,53 @@
 {
-  "timestamp": "2026-12-08T11:08:57.315382",
-  "keywords": "EN: [Agent Orchestration, LangGraph, CrewAI, AutoGen, Claude Opus, DeepSeek Coder, Phi-3, Mistral Large, ReAct pattern, Tool Use, Function Calling, Browser Automation, Computer Interaction, Multi-agent Systems, RAG optimization, Vector Databases, Knowledge Graphs, AI Agents, Solo Agents, Workflow Automation, Code Generation, Unit Testing, Test Generation, AI Cybersecurity, Provenance Tracking, Secure AI Builds, Data Privacy, Federated Learning]\nJP: [エージェントオーケストレーション, LangGraph, CrewAI, AutoGen, Claude Opus, DeepSeek Coder, Phi-3, Mistral Large, ReActパターン, ツール使用, 関数呼び出し, ブラウザ自動化, コンピュータ操作, マルチエージェントシステム, RAG最適化, ベクトルデータベース, ナレッジグラフ, AIエージェント, ソロエージェント, ワークフロー自動化, コード生成, 単体テスト, テスト生成, AIサイバーセキュリティ, プロバナンス追跡, セキュアAIビルド, データプライバシー, 連合学習]\nBUSINESS: [Microsoft-Anthropic deal, Google-Mistral partnership, Nvidia AI Foundry, HuggingFace Ecosystem expansion, OpenAI enterprise adoption, Anthropic Claude 3.5 Sonnet release, Meta Llama 3 availability, Cohere enterprise solutions, Together AI funding, Perplexity AI search integration, Databricks AI platform, AWS AI services, Azure AI services, Pinecone Series B, Weaviate Series A, LangChain Community growth, AutoGen enterprise support, Flowise enterprise features, Dify enterprise adoption, Humanloop Series B]",
-  "reports": [],
+  "timestamp": "2026-12-10T14:44:53.041680",
+  "keywords": "EN: [AI, security, data management, violence prevention, automotive design, AI agents, crash simulations, energy consumption, electricity, vulnerability assessment]\nVN: [AI, bảo mật, quản lý dữ liệu, ngăn chặn bạo lực, thiết kế ô tô, AI agents, mô phỏng va chạm, tiêu thụ năng lượng, điện, đánh giá lỗ hổng]\nMODELS: [ChatGPT, Codex, Astra]\nBUSINESS: [OpenAI and Moonshot partner, Mazda and OpenAI are rethinking, Millennium expands access to OpenAI models]",
+  "reports": [
+    {
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI cung cấp tài nguyên bảo mật và quản lý dữ liệu cho những người bảo vệ nhân quyền sử dụng AI, nhấn mạnh việc bảo vệ tài khoản và báo cáo mối quan ngại.",
+      "date": "2026-12-10T14:00:00"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI hợp tác với Moonshot để tăng cường biện pháp an toàn cho ChatGPT, bao gồm cảnh báo trong trò chuyện và tạm dừng tài khoản, nhằm ngăn chặn tổn hại liên quan đến bạo lực.",
+      "date": "2026-12-09T18:00:00"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Mazda và OpenAI đang khám phá việc sử dụng AI agents trong thiết kế ô tô, áp dụng mô phỏng để thử nghiệm các bộ phận va chạm, tối ưu khí động học và định hướng nghiên cứu tương lai.",
+      "date": "2026-12-09T16:00:00"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Nghiên cứu mới ước tính lượng năng lượng, nước và khí thải tiêu thụ để xử lý các truy vấn của ChatGPT và Codex, làm rõ phương pháp luận và giới hạn của việc sử dụng AI.",
+      "date": "2026-12-09T09:00:00"
+    },
+    {
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "OpenAI sử dụng Codex để điều phối phản ứng với các lỗ hổng bảo mật, đánh giá rủi ro trên các sản phẩm phần mềm và kiểm tra biện pháp phòng vệ trước khi phát hành bản vá.",
+      "date": "2026-12-08T18:00:00"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "RSS: OpenAI News",
+      "summary_vn": "Millennium mở rộng quyền truy cập vào các mô hình OpenAI như ChatGPT và Codex thông qua thỏa thuận nhiều năm. OpenAI sẽ tiếp tục hợp tác với đội ngũ kỹ thuật của Millennium để tối ưu hóa việc sử dụng.",
+      "date": "2026-12-08T05:00:00"
+    }
+  ],
   "debug_stats": {
-    "raw_total": 1447,
+    "raw_total": 1454,
     "duplicates": 0,
-    "final": 0
+    "final": 6
   }
 }

@@ -3225,5 +3225,47 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "Sierra đã ứng dụng Codex để xây dựng một nền tảng AI nội bộ, rút ngắn thời gian hoàn thành công việc từ 3 tháng xuống còn 2 ngày. Nền tảng này hỗ trợ nhân viên tìm kiếm thông tin, chuẩn bị họp và phát triển code, cho thấy khả năng tăng tốc quy trình làm việc hiệu quả.",
     "date": "2026-12-04T00:00:00"
+  },
+  {
+    "title": "Honoring human rights defenders",
+    "link": "https://openai.com/index/honoring-human-rights-defenders",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI cung cấp tài nguyên bảo mật và quản lý dữ liệu cho những người bảo vệ nhân quyền sử dụng AI, nhấn mạnh việc bảo vệ tài khoản và báo cáo mối quan ngại.",
+    "date": "2026-12-10T14:00:00"
+  },
+  {
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI hợp tác với Moonshot để tăng cường biện pháp an toàn cho ChatGPT, bao gồm cảnh báo trong trò chuyện và tạm dừng tài khoản, nhằm ngăn chặn tổn hại liên quan đến bạo lực.",
+    "date": "2026-12-09T18:00:00"
+  },
+  {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Mazda và OpenAI đang khám phá việc sử dụng AI agents trong thiết kế ô tô, áp dụng mô phỏng để thử nghiệm các bộ phận va chạm, tối ưu khí động học và định hướng nghiên cứu tương lai.",
+    "date": "2026-12-09T16:00:00"
+  },
+  {
+    "title": "How much water and electricity does AI use?",
+    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Nghiên cứu mới ước tính lượng năng lượng, nước và khí thải tiêu thụ để xử lý các truy vấn của ChatGPT và Codex, làm rõ phương pháp luận và giới hạn của việc sử dụng AI.",
+    "date": "2026-12-09T09:00:00"
+  },
+  {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "link": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI sử dụng Codex để điều phối phản ứng với các lỗ hổng bảo mật, đánh giá rủi ro trên các sản phẩm phần mềm và kiểm tra biện pháp phòng vệ trước khi phát hành bản vá.",
+    "date": "2026-12-08T18:00:00"
+  },
+  {
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "link": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Millennium mở rộng quyền truy cập vào các mô hình OpenAI như ChatGPT và Codex thông qua thỏa thuận nhiều năm. OpenAI sẽ tiếp tục hợp tác với đội ngũ kỹ thuật của Millennium để tối ưu hóa việc sử dụng.",
+    "date": "2026-12-08T05:00:00"
   }
 ]
