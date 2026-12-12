@@ -80,7 +80,9 @@
     "Gestalt",
     "MedChemBench",
     "Luna",
-    "OpenAI"
+    "OpenAI",
+    "GPT-6.3 Astra",
+    "GPT-6 Cyber"
   ],
   "legacy": [
     "GPT-4",

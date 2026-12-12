@@ -1,17 +1,5 @@
 {
   "entities": [
-    "Together AI funding",
-    "Perplexity AI search integration",
-    "Databricks AI platform",
-    "AWS AI services",
-    "Azure AI services",
-    "Pinecone Series B",
-    "Weaviate Series A",
-    "LangChain Community growth",
-    "AutoGen enterprise support",
-    "Flowise enterprise features",
-    "Dify enterprise adoption",
-    "Humanloop Series B",
     "Microsoft-Nvidia AI infrastructure deal",
     "Anthropic Claude 3.7 release",
     "Google Gemini 2.0 preview",
@@ -29,6 +17,18 @@
     "AI agent privacy regulations",
     "OpenAI and Moonshot partner",
     "Mazda and OpenAI are rethinking",
-    "Millennium expands access to OpenAI models"
+    "Millennium expands access to OpenAI models",
+    "Microsoft-Mistral partnership",
+    "Anthropic Claude 3.5 launch",
+    "Perplexity AI Series B funding",
+    "HuggingFace new enterprise features",
+    "Nvidia Blackwell GPU shipments",
+    "Google Gemini 1.5 Pro enterprise adoption",
+    "Cohere Command R+ integration",
+    "Microsoft Copilot for Sales integration",
+    "XAI Grok integration",
+    "Auto-GPT commercialization",
+    "LangChain for enterprise workflows",
+    "100 million USD loan to Housing Accelerator Fund"
   ]
 }

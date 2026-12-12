@@ -1,53 +1,39 @@
 {
-  "timestamp": "2026-12-10T14:44:53.041680",
-  "keywords": "EN: [AI, security, data management, violence prevention, automotive design, AI agents, crash simulations, energy consumption, electricity, vulnerability assessment]\nVN: [AI, bảo mật, quản lý dữ liệu, ngăn chặn bạo lực, thiết kế ô tô, AI agents, mô phỏng va chạm, tiêu thụ năng lượng, điện, đánh giá lỗ hổng]\nMODELS: [ChatGPT, Codex, Astra]\nBUSINESS: [OpenAI and Moonshot partner, Mazda and OpenAI are rethinking, Millennium expands access to OpenAI models]",
+  "timestamp": "2026-12-12T15:00:49.048433",
+  "keywords": "EN: [AI model, complex tasks, superior processing, difficult problems, browser bugs, testing, patches, housing fund, user accounts, personalized services]\nVN: [mô hình AI, tác vụ phức tạp, xử lý vượt trội, bài toán khó khăn, lỗi trình duyệt, thử nghiệm, bản vá, quỹ nhà ở, tài khoản người dùng, cá nhân hóa dịch vụ]\nMODELS: [GPT-6.3 Astra, GPT-6 Cyber]\nBUSINESS: [100 million USD loan to Housing Accelerator Fund]",
   "reports": [
     {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI cung cấp tài nguyên bảo mật và quản lý dữ liệu cho những người bảo vệ nhân quyền sử dụng AI, nhấn mạnh việc bảo vệ tài khoản và báo cáo mối quan ngại.",
-      "date": "2026-12-10T14:00:00"
+      "summary_vn": "OpenAI ra mắt GPT-6.3 Astra, một mô hình flagship mới dành cho các tác vụ phức tạp. Mô hình này được kỳ vọng sẽ mang lại khả năng xử lý vượt trội, giải quyết các bài toán khó khăn trong nhiều lĩnh vực.",
+      "date": "2026-12-11T19:00:00"
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI hợp tác với Moonshot để tăng cường biện pháp an toàn cho ChatGPT, bao gồm cảnh báo trong trò chuyện và tạm dừng tài khoản, nhằm ngăn chặn tổn hại liên quan đến bạo lực.",
-      "date": "2026-12-09T18:00:00"
+      "summary_vn": "Mozilla đã ứng dụng GPT-6 Cyber để phát hiện 146 lỗi trong trình duyệt Firefox chỉ sau khoảng ba tuần thử nghiệm. Các kỹ sư trình duyệt của Mozilla sau đó sẽ đánh giá và xem xét các bản vá trước khi phát hành tới người dùng.",
+      "date": "2026-12-11T00:00:00"
     },
     {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Mazda và OpenAI đang khám phá việc sử dụng AI agents trong thiết kế ô tô, áp dụng mô phỏng để thử nghiệm các bộ phận va chạm, tối ưu khí động học và định hướng nghiên cứu tương lai.",
-      "date": "2026-12-09T16:00:00"
+      "summary_vn": "OpenAI cam kết khoản vay lên tới 100 triệu USD cho Housing Accelerator Fund tại San Francisco. Mục tiêu là hỗ trợ các dự án nhà ở đang bị đình trệ có thể bắt đầu triển khai.",
+      "date": "2026-12-10T15:00:00"
     },
     {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Nghiên cứu mới ước tính lượng năng lượng, nước và khí thải tiêu thụ để xử lý các truy vấn của ChatGPT và Codex, làm rõ phương pháp luận và giới hạn của việc sử dụng AI.",
-      "date": "2026-12-09T09:00:00"
-    },
-    {
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "link": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI sử dụng Codex để điều phối phản ứng với các lỗ hổng bảo mật, đánh giá rủi ro trên các sản phẩm phần mềm và kiểm tra biện pháp phòng vệ trước khi phát hành bản vá.",
-      "date": "2026-12-08T18:00:00"
-    },
-    {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "Millennium mở rộng quyền truy cập vào các mô hình OpenAI như ChatGPT và Codex thông qua thỏa thuận nhiều năm. OpenAI sẽ tiếp tục hợp tác với đội ngũ kỹ thuật của Millennium để tối ưu hóa việc sử dụng.",
-      "date": "2026-12-08T05:00:00"
+      "summary_vn": "OpenAI cung cấp thông tin chi tiết về cách các chương trình máy tính của họ có thể sử dụng thông tin cá nhân để quản lý tài khoản và cá nhân hóa dịch vụ cho người dùng tại Úc, tuân thủ các quy định về quyền riêng tư.",
+      "date": "2026-12-10T12:00:00"
     }
   ],
   "debug_stats": {
-    "raw_total": 1454,
-    "duplicates": 0,
-    "final": 6
+    "raw_total": 1459,
+    "duplicates": 3,
+    "final": 4
   }
 }

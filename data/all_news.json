@@ -3267,5 +3267,33 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "Millennium mở rộng quyền truy cập vào các mô hình OpenAI như ChatGPT và Codex thông qua thỏa thuận nhiều năm. OpenAI sẽ tiếp tục hợp tác với đội ngũ kỹ thuật của Millennium để tối ưu hóa việc sử dụng.",
     "date": "2026-12-08T05:00:00"
+  },
+  {
+    "title": "Introducing GPT‑6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI ra mắt GPT-6.3 Astra, một mô hình flagship mới dành cho các tác vụ phức tạp. Mô hình này được kỳ vọng sẽ mang lại khả năng xử lý vượt trội, giải quyết các bài toán khó khăn trong nhiều lĩnh vực.",
+    "date": "2026-12-11T19:00:00"
+  },
+  {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Mozilla đã ứng dụng GPT-6 Cyber để phát hiện 146 lỗi trong trình duyệt Firefox chỉ sau khoảng ba tuần thử nghiệm. Các kỹ sư trình duyệt của Mozilla sau đó sẽ đánh giá và xem xét các bản vá trước khi phát hành tới người dùng.",
+    "date": "2026-12-11T00:00:00"
+  },
+  {
+    "title": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI cam kết khoản vay lên tới 100 triệu USD cho Housing Accelerator Fund tại San Francisco. Mục tiêu là hỗ trợ các dự án nhà ở đang bị đình trệ có thể bắt đầu triển khai.",
+    "date": "2026-12-10T15:00:00"
+  },
+  {
+    "title": "Additional privacy information for Australian users",
+    "link": "https://openai.com/policies/au-privacy-information",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI cung cấp thông tin chi tiết về cách các chương trình máy tính của họ có thể sử dụng thông tin cá nhân để quản lý tài khoản và cá nhân hóa dịch vụ cho người dùng tại Úc, tuân thủ các quy định về quyền riêng tư.",
+    "date": "2026-12-10T12:00:00"
   }
 ]
