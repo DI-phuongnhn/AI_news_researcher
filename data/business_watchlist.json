@@ -1,14 +1,5 @@
 {
   "entities": [
-    "Microsoft-Nvidia AI infrastructure deal",
-    "Anthropic Claude 3.7 release",
-    "Google Gemini 2.0 preview",
-    "HuggingFace Transformers v5",
-    "Meta Llama 3.1 update",
-    "Together AI Series C funding",
-    "Mistral AI new model announcement",
-    "OpenAI Assistant API integrations",
-    "LangChain AgentExec",
     "CrewAI partnerships",
     "NVIDIA Blackwell GPU adoption",
     "Amazon Bedrock expansion",
@@ -29,6 +20,15 @@
     "XAI Grok integration",
     "Auto-GPT commercialization",
     "LangChain for enterprise workflows",
-    "100 million USD loan to Housing Accelerator Fund"
+    "100 million USD loan to Housing Accelerator Fund",
+    "OpenAI releases GPT-6.3 Astra",
+    "OpenAI integrated API with ChatGPT and Codex",
+    "OpenAI uses GPT-6 Cyber for security vulnerability assessment in NGINX",
+    "AI adoption doubled in 2026",
+    "Meesho uses GPT-6.1 Sol and Codex SDK for automated code review",
+    "OpenAI partners with NORAD for \"NORAD Tracks Santa\"",
+    "OpenAI launches Skydive app for ChatGPT",
+    "Ollive AI uses Decisions API and Codex for AI liability insurance",
+    "MIXI uses Codex for software development and mobile game testing"
   ]
 }

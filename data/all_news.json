@@ -3295,5 +3295,82 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "OpenAI cung cấp thông tin chi tiết về cách các chương trình máy tính của họ có thể sử dụng thông tin cá nhân để quản lý tài khoản và cá nhân hóa dịch vụ cho người dùng tại Úc, tuân thủ các quy định về quyền riêng tư.",
     "date": "2026-12-10T12:00:00"
+  },
+  {
+    "title": "OpenAI releases GPT-6.3 Astra",
+    "link": "https://mashable.com/tech/openai-releases-gpt-6-3-astra",
+    "source": "Search: ** GPT-6.3 Astra",
+    "summary_vn": "OpenAI ra mắt GPT-6.3 Astra, khả năng mới này đã có sẵn cho tất cả người dùng trả phí của ChatGPT và Codex. Mô hình mới này được tích hợp API với mức giá tương đương GPT-6.2 Astra, mang lại sự cải thiện về hiệu suất và khả năng xử lý cho các ứng dụng và nền tảng.",
+    "date": "2026-12-12T19:59:00"
+  },
+  {
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Bài viết \"The judgement bubble\" thảo luận về việc tại sao ngay cả với AI siêu thông minh, lời khuyên của con người vẫn giữ vai trò quan trọng. Điều này nhấn mạnh sự cần thiết của yếu tố phán đoán cá nhân trong việc ra quyết định, ngay cả khi có sự hỗ trợ của AI tiên tiến.",
+    "date": "2026-12-15T18:00:00"
+  },
+  {
+    "title": "Dynamic Weird Machine Programming",
+    "link": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI đã áp dụng GPT-6 Cyber cùng kỹ thuật lập trình dynamic weird machine để đánh giá lỗ hổng bảo mật trong NGINX HTTP/2. Nghiên cứu này cho thấy một số lỗ hổng có thể bị khai thác dễ dàng hơn dự kiến ban đầu, cảnh báo về các rủi ro tiềm ẩn.",
+    "date": "2026-12-15T18:00:00"
+  },
+  {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "link": "https://openai.com/index/enterprise-ai-in-2027",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Việc sử dụng AI trong doanh nghiệp đã tăng gấp đôi trong năm 2026, với sự lan rộng của các AI Agent trên nhiều ngành công nghiệp. Điều này cho thấy xu hướng phát triển mạnh mẽ của các doanh nghiệp tiên phong trong việc ứng dụng AI và chuẩn bị cho kỷ nguyên doanh nghiệp dựa trên Agentic.",
+    "date": "2026-12-15T06:00:00"
+  },
+  {
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Nền tảng thương mại điện tử Meesho đã ứng dụng GPT-6.1 Sol và Codex SDK để xây dựng hệ thống xem xét code tự động. Hệ thống này giúp phát hiện các lỗi đã biết và cảnh báo các thay đổi có rủi ro cao để con người xem xét, tối ưu hóa quy trình phát triển phần mềm.",
+    "date": "2026-12-15T08:00:00"
+  },
+  {
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "link": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI hợp tác với NORAD để tăng cường trải nghiệm \"NORAD Tracks Santa\", cho phép người dùng tạo hình ông già Noel, thiết kế đồ chơi hoặc sáng tạo câu chuyện Giáng sinh bằng các công cụ AI tương tác.",
+    "date": "2026-12-14T20:00:00"
+  },
+  {
+    "title": "Meet Skydive",
+    "link": "https://openai.com/index/meet-skydive",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Skydive là một ứng dụng mới của OpenAI cho phép ChatGPT tương tác và điều khiển máy Mac của người dùng trong thời gian thực thông qua các chỉ dẫn bằng giọng nói hoặc văn bản, mang lại khả năng điều khiển giao diện đồ họa cho AI.",
+    "date": "2026-12-14T18:00:00"
+  },
+  {
+    "title": "Preserving human understanding in the age of superintelligence",
+    "link": "https://openai.com/index/preserving-human-understanding",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI công bố kế hoạch duy trì sự kiểm soát của con người đối với nghiên cứu AI, nhấn mạnh chiến lược không theo đuổi khả năng tự cải thiện lặp lại hoàn toàn (recursive self-improvement) của các mô hình siêu trí tuệ.",
+    "date": "2026-12-14T12:00:00"
+  },
+  {
+    "title": "Is insurance the answer?",
+    "link": "https://openai.com/index/is-insurance-the-answer",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Bài viết khám phá vai trò của bảo hiểm trong việc quản lý rủi ro mất kiểm soát các AI tiên tiến (frontier AI agents) trong các phòng lab nghiên cứu, đề xuất phương án định giá dựa trên các đánh giá độc lập về khả năng xảy ra sự cố.",
+    "date": "2026-12-14T18:00:00"
+  },
+  {
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Ollive AI phát triển một lớp bảo hiểm cho các AI liability bằng cách sử dụng Decisions API để phát hiện vi phạm tiềm ẩn và Codex để kiểm tra các bản vá lỗi, nhằm đảm bảo an toàn cho các AI agent.",
+    "date": "2026-12-14T00:00:00"
+  },
+  {
+    "title": "How teams across MIXI build software with Codex",
+    "link": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "MIXI đang ứng dụng Codex, một công cụ AI của OpenAI, để tăng tốc phát triển phần mềm và thử nghiệm game di động. Mô hình này giúp các thành viên không có kinh nghiệm lập trình cũng có thể xây dựng các giải pháp như kết nối robot với cảm biến chỉ trong một tuần, mang lại giá trị kinh doanh rõ rệt thông qua việc giảm thời gian phát triển và đơn giản hóa quy trình làm việc.",
+    "date": "2026-12-14T00:00:00"
   }
 ]
