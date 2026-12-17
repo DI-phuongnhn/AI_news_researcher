@@ -3372,5 +3372,19 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "MIXI đang ứng dụng Codex, một công cụ AI của OpenAI, để tăng tốc phát triển phần mềm và thử nghiệm game di động. Mô hình này giúp các thành viên không có kinh nghiệm lập trình cũng có thể xây dựng các giải pháp như kết nối robot với cảm biến chỉ trong một tuần, mang lại giá trị kinh doanh rõ rệt thông qua việc giảm thời gian phát triển và đơn giản hóa quy trình làm việc.",
     "date": "2026-12-14T00:00:00"
+  },
+  {
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Deutsche Telekom ứng dụng các mô hình OpenAI và Codex để tích hợp khả năng dịch thuật thời gian thực vào các cuộc gọi điện thoại. Giải pháp này giúp xóa bỏ rào cản ngôn ngữ và thúc đẩy đổi mới, chứng minh giá trị kinh doanh trong việc kết nối khách hàng hiệu quả.",
+    "date": "2026-12-16T00:00:00"
+  },
+  {
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Brex đang thử nghiệm Daybreak, một hệ thống AI, nhằm tăng tốc độ đánh giá bảo mật ứng dụng. Công cụ này giúp kỹ sư ưu tiên các cảnh báo, cải thiện quy trình và giảm thời gian xem xét, mang lại lợi ích kinh doanh rõ rệt trong việc đảm bảo an ninh.",
+    "date": "2026-12-16T00:00:00"
   }
 ]
