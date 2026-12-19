@@ -3386,5 +3386,89 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "Brex đang thử nghiệm Daybreak, một hệ thống AI, nhằm tăng tốc độ đánh giá bảo mật ứng dụng. Công cụ này giúp kỹ sư ưu tiên các cảnh báo, cải thiện quy trình và giảm thời gian xem xét, mang lại lợi ích kinh doanh rõ rệt trong việc đảm bảo an ninh.",
     "date": "2026-12-16T00:00:00"
+  },
+  {
+    "title": "Why Researchers Are Bringing Agentic AI To The Deskside",
+    "link": "https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/",
+    "source": "Search: **\nAgentic workflows",
+    "summary_vn": "Dell Technologies và NVIDIA đang đưa \"agentic AI\" đến gần hơn với các nhà nghiên cứu bằng cách cho phép \"agentic workflows\" hiệu quả hơn, tăng cường khả năng kiểm soát dữ liệu và hỗ trợ khám phá khoa học.",
+    "date": "2026-12-18T23:40:00"
+  },
+  {
+    "title": "Beyond RAG: 5 ways the Dell AI Data Platform reshapes the agentic AI data layer",
+    "link": "https://www.itpro.com/hardware/beyond-rag-5-ways-the-dell-ai-data-platform-reshapes-the-agentic-ai-data-layer",
+    "source": "Search: **\nAgentic workflows",
+    "summary_vn": "Nền tảng Dữ liệu AI của Dell đang cải tiến lớp dữ liệu cho \"agentic AI\" bằng cách vượt ra ngoài RAG truyền thống, cho phép các mô hình AI tự đưa ra quyết định phức tạp hơn trong việc truy xuất dữ liệu.",
+    "date": "2026-12-18T18:37:00"
+  },
+  {
+    "title": "Agentic Product Development 101: Where Agents Help, Where They Run",
+    "link": "https://www.industryweek.com/webinars/webinar/55424781/agentic-product-development-101-where-agents-help-where-they-run",
+    "source": "Search: **\nAgentic workflows",
+    "summary_vn": "Hội thảo webinar với chuyên gia Dell Technologies và NVIDIA sẽ khám phá cách AI agents trên các mô hình local, open-weight có thể tự động hóa các bước CAD và mô phỏng lặp đi lặp lại, giải phóng thời gian cho nhà nghiên cứu.",
+    "date": "2026-12-17T00:00:00"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI đang đo lường sự giám sát của con người trong nghiên cứu AI, theo dõi các quyết định do Codex đưa ra trong thiết kế thử nghiệm và tần suất các nhà nghiên cứu có thể xác định được chúng.",
+    "date": "2026-12-18T11:30:00"
+  },
+  {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "link": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI đã xây dựng tính năng Intelligent UI trong ChatGPT bằng cách sử dụng định dạng phản hồi mới, trình biên dịch phía máy chủ, runtime phía máy khách và các trình kết xuất native của nền tảng.",
+    "date": "2026-12-18T08:00:00"
+  },
+  {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "GPT-Live-1.2 được tích hợp vào ChatGPT và API của OpenAI, cho phép giao tiếp video song công hoàn toàn theo thời gian thực. Tính năng này giúp AI có thể vừa nhìn thấy nội dung người dùng chia sẻ, vừa lắng nghe và phản hồi đồng thời, nâng cao trải nghiệm tương tác.",
+    "date": "2026-12-18T08:00:00"
+  },
+  {
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Abundance Wealth Counselors đang ứng dụng AI, cụ thể là ChatGPT và Codex, để tự động hóa quy trình giấy tờ, phát triển các công cụ tùy chỉnh và phát hiện sớm các vấn đề tiềm ẩn. Giải pháp này giúp tối ưu hóa hoạt động và giảm thiểu rủi ro cho doanh nghiệp.",
+    "date": "2026-12-18T00:00:00"
+  },
+  {
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "link": "https://openai.com/business/customer-stories/qodo",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Phiên bản GPT-5.6 cải thiện tốc độ đánh giá mã nguồn và giảm tiêu thụ token so với GPT-5.5. Phiên bản GPT-6 còn nâng cao hiệu quả phát hiện lỗi, khi người dùng hành động dựa trên các cảnh báo lỗi tăng 20%.",
+    "date": "2026-12-18T00:00:00"
+  },
+  {
+    "title": "Market beyond your means",
+    "link": "https://openai.com/index/market-beyond-your-means",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Plugin ChatGPT for Marketing mới cho phép chuyển đổi dữ liệu nghiên cứu khách hàng thành các bản tóm tắt chiến dịch, email, quảng cáo và video phù hợp với thương hiệu. Điều này giúp doanh nghiệp tối ưu hóa hoạt động marketing một cách hiệu quả.",
+    "date": "2026-12-18T00:00:00"
+  },
+  {
+    "title": "From better models to faster inference with Etched",
+    "link": "https://openai.com/index/faster-inference-with-etched",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "Các mô hình AI của OpenAI đã được tối ưu hóa để tăng tốc độ inference trên chip Etched. Một kernel Kimi-K3 đã được xây dựng và tinh chỉnh trong 28 giờ, đạt 97% hiệu suất tối đa, cho thấy tiềm năng cải thiện tốc độ xử lý của các mô hình AI.",
+    "date": "2026-12-18T00:00:00"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI công bố báo cáo về việc ChatGPT hỗ trợ cử tri tiếp cận thông tin đáng tin cậy trong cuộc bầu cử năm 2026, đồng thời nêu bật các biện pháp chống lạm dụng AI và bảo vệ hệ thống bầu cử.",
+    "date": "2026-12-17T17:00:00"
+  },
+  {
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "link": "https://openai.com/business/customer-stories/perfectted",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "PerfectTed ứng dụng ChatGPT, Codex và OpenAI API để thúc đẩy sáng tạo, tự động hóa quy trình làm việc, giúp thương hiệu trà matcha toàn cầu mở rộng quy mô kinh doanh và nâng cao năng suất đội ngũ.",
+    "date": "2026-12-17T00:00:00"
   }
 ]

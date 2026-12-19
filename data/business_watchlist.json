@@ -1,6 +1,5 @@
 {
   "entities": [
-    "Meesho uses GPT-6.1 Sol and Codex SDK for automated code review",
     "OpenAI partners with NORAD for \"NORAD Tracks Santa\"",
     "OpenAI launches Skydive app for ChatGPT",
     "Ollive AI uses Decisions API and Codex for AI liability insurance",
@@ -29,6 +28,7 @@
     "NCSC AI-assisted cyberattack warning",
     "Microsoft NemesIIS vulnerability exploit",
     "Taiwan-Japan Economic Framework Agreement",
-    "** integration"
+    "** integration",
+    "**"
   ]
 }
