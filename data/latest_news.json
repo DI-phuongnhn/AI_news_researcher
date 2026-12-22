@@ -1,95 +1,46 @@
 {
-  "timestamp": "2026-12-19T05:36:24.324922",
-  "keywords": "Here's the extraction based on your request:\n\n**EN:**\n[Agentic AI, Deskside, Agentic workflows, Data control, Scientific discovery, Data layer, Autonomous decision-making, Data retrieval, Local models, Open-weight models, CAD, Simulation, Human oversight, Experimental design, Intelligent UI, Server-side compiler, Client-side runtime, Native renderers, Full-duplex video, Real-time communication, Document automation, Custom tools, Early issue detection, Code review, Token consumption, Bug detection, Marketing campaigns, Brand-aligned content, Customer research data, Model optimization, Inference speed, Kernel, Maximum performance, Election information, Abuse mitigation, Electoral system protection, Workflow automation, Business scaling, Team productivity]\n\n**VN:**\n[AI có tác nhân, Máy tính để bàn, Luồng làm việc có tác nhân, Kiểm soát dữ liệu, Khám phá khoa học, Lớp dữ liệu, Ra quyết định tự trị, Truy xuất dữ liệu, Mô hình cục bộ, Mô hình trọng lượng mở, CAD, Mô phỏng, Giám sát của con người, Thiết kế thử nghiệm, Giao diện người dùng thông minh, Trình biên dịch phía máy chủ, Thời gian chạy phía máy khách, Trình kết xuất gốc, Video song công, Giao tiếp thời gian thực, Tự động hóa tài liệu, Công cụ tùy chỉnh, Phát hiện vấn đề sớm, Đánh giá mã, Tiêu thụ token, Phát hiện lỗi, Chiến dịch tiếp thị, Nội dung phù hợp thương hiệu, Dữ liệu nghiên cứu khách hàng, Tối ưu hóa mô hình, Tốc độ suy luận, Kernel, Hiệu suất tối đa, Thông tin bầu cử, Giảm thiểu lạm dụng, Bảo vệ hệ thống bầu cử, Tự động hóa quy trình làm việc, Mở rộng kinh doanh, Năng suất đội ngũ]\n\n**MODELS:**\n[Codex, ChatGPT, GPT-Live-1.2, GPT-5.6, GPT-5.5, GPT-6, Kimi-K3]\n\n**BUSINESS:**\n[Dell Technologies, NVIDIA, OpenAI, Dell AI Data Platform, Abundance Wealth Counselors, PerfectTed]",
+  "timestamp": "2026-12-22T06:56:55.685857",
+  "keywords": "EN: [AI, advanced AI capabilities, physicists, modeling the expanding universe, Standard Model simulation, game development, content creation, business teams, data analysis, cybersecurity, vulnerability research, reverse engineering, binary analysis]\nVN: [AI, khả năng AI tiên tiến, nhà vật lý, mô hình hóa vũ trụ đang giãn nở, mô phỏng Mô hình Chuẩn, phát triển game, sáng tạo nội dung, đội ngũ kinh doanh, phân tích số liệu, an ninh mạng, nghiên cứu lỗ hổng bảo mật, kỹ thuật đảo ngược, phân tích binary]\nMODELS: [OpenAI Voyager, GPT-Ada, GPT-6.3 Astra, GPT‑6.2 Cyber]\nBUSINESS: []",
   "reports": [
     {
-      "title": "Why Researchers Are Bringing Agentic AI To The Deskside",
-      "link": "https://www.forbes.com/sites/delltechnologies/2026/12/18/why-researchers-are-bringing-agentic-ai-to-the-deskside/",
-      "source": "Search: **\nAgentic workflows",
-      "summary_vn": "Dell Technologies và NVIDIA đang đưa \"agentic AI\" đến gần hơn với các nhà nghiên cứu bằng cách cho phép \"agentic workflows\" hiệu quả hơn, tăng cường khả năng kiểm soát dữ liệu và hỗ trợ khám phá khoa học.",
-      "date": "2026-12-18T23:40:00"
-    },
-    {
-      "title": "Beyond RAG: 5 ways the Dell AI Data Platform reshapes the agentic AI data layer",
-      "link": "https://www.itpro.com/hardware/beyond-rag-5-ways-the-dell-ai-data-platform-reshapes-the-agentic-ai-data-layer",
-      "source": "Search: **\nAgentic workflows",
-      "summary_vn": "Nền tảng Dữ liệu AI của Dell đang cải tiến lớp dữ liệu cho \"agentic AI\" bằng cách vượt ra ngoài RAG truyền thống, cho phép các mô hình AI tự đưa ra quyết định phức tạp hơn trong việc truy xuất dữ liệu.",
-      "date": "2026-12-18T18:37:00"
-    },
-    {
-      "title": "Agentic Product Development 101: Where Agents Help, Where They Run",
-      "link": "https://www.industryweek.com/webinars/webinar/55424781/agentic-product-development-101-where-agents-help-where-they-run",
-      "source": "Search: **\nAgentic workflows",
-      "summary_vn": "Hội thảo webinar với chuyên gia Dell Technologies và NVIDIA sẽ khám phá cách AI agents trên các mô hình local, open-weight có thể tự động hóa các bước CAD và mô phỏng lặp đi lặp lại, giải phóng thời gian cho nhà nghiên cứu.",
-      "date": "2026-12-17T00:00:00"
-    },
-    {
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI đang đo lường sự giám sát của con người trong nghiên cứu AI, theo dõi các quyết định do Codex đưa ra trong thiết kế thử nghiệm và tần suất các nhà nghiên cứu có thể xác định được chúng.",
-      "date": "2026-12-18T11:30:00"
+      "summary_vn": "OpenAI Voyager là một chương trình mới cho phép các công ty và nhà nghiên cứu truy cập vào các khả năng AI tiên tiến để giải quyết các vấn đề lâu đời và đạt được kết quả đột phá.",
+      "date": "2026-12-21T14:00:00"
     },
     {
-      "title": "How we built Intelligent UI in ChatGPT",
-      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI đã xây dựng tính năng Intelligent UI trong ChatGPT bằng cách sử dụng định dạng phản hồi mới, trình biên dịch phía máy chủ, runtime phía máy khách và các trình kết xuất native của nền tảng.",
-      "date": "2026-12-18T08:00:00"
+      "summary_vn": "Mô hình GPT-Ada đã hỗ trợ các nhà vật lý trong việc mô hình hóa vũ trụ đang giãn nở và tiến gần hơn đến việc mô phỏng Mô hình Chuẩn (Standard Model) trong thời gian thực, thể hiện khả năng ứng dụng trong nghiên cứu khoa học cơ bản.",
+      "date": "2026-12-21T06:00:00"
     },
     {
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
       "source": "RSS: OpenAI News",
-      "summary_vn": "GPT-Live-1.2 được tích hợp vào ChatGPT và API của OpenAI, cho phép giao tiếp video song công hoàn toàn theo thời gian thực. Tính năng này giúp AI có thể vừa nhìn thấy nội dung người dùng chia sẻ, vừa lắng nghe và phản hồi đồng thời, nâng cao trải nghiệm tương tác.",
-      "date": "2026-12-18T08:00:00"
+      "summary_vn": "OpenAI đã sử dụng GPT-Ada để phát triển hai trò chơi trong vòng hai tuần, cho thấy tiềm năng của mô hình trong lĩnh vực phát triển game và sáng tạo nội dung.",
+      "date": "2026-12-21T05:44:00"
     },
     {
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Abundance Wealth Counselors đang ứng dụng AI, cụ thể là ChatGPT và Codex, để tự động hóa quy trình giấy tờ, phát triển các công cụ tùy chỉnh và phát hiện sớm các vấn đề tiềm ẩn. Giải pháp này giúp tối ưu hóa hoạt động và giảm thiểu rủi ro cho doanh nghiệp.",
-      "date": "2026-12-18T00:00:00"
+      "summary_vn": "Hebbia đã đạt được kết quả chính xác với GPT-6.3 Astra, giúp các đội ngũ kinh doanh giảm thiểu thời gian phân tích số liệu và tập trung vào việc đánh giá ý nghĩa của chúng, mang lại giá trị kinh doanh rõ rệt.",
+      "date": "2026-12-21T00:00:00"
     },
     {
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "link": "https://openai.com/business/customer-stories/qodo",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Phiên bản GPT-5.6 cải thiện tốc độ đánh giá mã nguồn và giảm tiêu thụ token so với GPT-5.5. Phiên bản GPT-6 còn nâng cao hiệu quả phát hiện lỗi, khi người dùng hành động dựa trên các cảnh báo lỗi tăng 20%.",
-      "date": "2026-12-18T00:00:00"
-    },
-    {
-      "title": "Market beyond your means",
-      "link": "https://openai.com/index/market-beyond-your-means",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "Plugin ChatGPT for Marketing mới cho phép chuyển đổi dữ liệu nghiên cứu khách hàng thành các bản tóm tắt chiến dịch, email, quảng cáo và video phù hợp với thương hiệu. Điều này giúp doanh nghiệp tối ưu hóa hoạt động marketing một cách hiệu quả.",
-      "date": "2026-12-18T00:00:00"
-    },
-    {
-      "title": "From better models to faster inference with Etched",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "Các mô hình AI của OpenAI đã được tối ưu hóa để tăng tốc độ inference trên chip Etched. Một kernel Kimi-K3 đã được xây dựng và tinh chỉnh trong 28 giờ, đạt 97% hiệu suất tối đa, cho thấy tiềm năng cải thiện tốc độ xử lý của các mô hình AI.",
-      "date": "2026-12-18T00:00:00"
-    },
-    {
-      "title": "Global post-election report",
-      "link": "https://openai.com/index/global-post-election-report",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI công bố báo cáo về việc ChatGPT hỗ trợ cử tri tiếp cận thông tin đáng tin cậy trong cuộc bầu cử năm 2026, đồng thời nêu bật các biện pháp chống lạm dụng AI và bảo vệ hệ thống bầu cử.",
-      "date": "2026-12-17T17:00:00"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "PerfectTed ứng dụng ChatGPT, Codex và OpenAI API để thúc đẩy sáng tạo, tự động hóa quy trình làm việc, giúp thương hiệu trà matcha toàn cầu mở rộng quy mô kinh doanh và nâng cao năng suất đội ngũ.",
-      "date": "2026-12-17T00:00:00"
+      "summary_vn": "GPT-6.2 Cyber là mô hình an ninh mạng mới nhất của OpenAI, được thiết kế cho nghiên cứu lỗ hổng bảo mật và kỹ thuật đảo ngược binary, cung cấp khả năng phân tích chuyên sâu cho các chuyên gia an ninh mạng.",
+      "date": "2026-12-21T00:00:00"
     }
   ],
   "debug_stats": {
-    "raw_total": 1486,
+    "raw_total": 1487,
     "duplicates": 0,
-    "final": 12
+    "final": 5
   }
 }

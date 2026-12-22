@@ -84,7 +84,10 @@
     "GPT-6.3 Astra",
     "GPT-6 Cyber",
     "Decisions API",
-    "** OpenAI"
+    "** OpenAI",
+    "OpenAI Voyager",
+    "GPT-Ada",
+    "GPT‑6.2 Cyber"
   ],
   "legacy": [
     "GPT-4",
