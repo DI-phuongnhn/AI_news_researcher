@@ -3505,5 +3505,40 @@
     "source": "RSS: OpenAI News",
     "summary_vn": "GPT-6.2 Cyber là mô hình an ninh mạng mới nhất của OpenAI, được thiết kế cho nghiên cứu lỗ hổng bảo mật và kỹ thuật đảo ngược binary, cung cấp khả năng phân tích chuyên sâu cho các chuyên gia an ninh mạng.",
     "date": "2026-12-21T00:00:00"
+  },
+  {
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI giới thiệu cách nghệ sĩ sử dụng AI để tạo và chỉnh sửa animation, cho phép tùy chỉnh hoàn toàn. Công cụ này mở ra khả năng sáng tạo mới trong lĩnh vực hình ảnh động.",
+    "date": "2026-12-23T00:00:00"
+  },
+  {
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI đang nghiên cứu các hành vi sáng tạo và xã hội bất ngờ trong nhóm AI Agents, tập trung vào các vấn đề liên quan đến Alignment và kiểm soát.",
+    "date": "2026-12-23T00:00:00"
+  },
+  {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "ChatGPT for Financial Services được nâng cấp với GPT-6.3 Astra, mang lại khả năng suy luận tài chính mạnh mẽ hơn, cải thiện tìm kiếm, công cụ sàng lọc công ty và dữ liệu tài chính mở rộng.",
+    "date": "2026-12-22T19:00:00"
+  },
+  {
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI giải thích phương pháp Safety Cases để đánh giá Alignment, Containment và Monitoring, quyết định thời điểm bắt đầu hoặc tạm dừng quá trình huấn luyện AI.",
+    "date": "2026-12-22T12:00:00"
+  },
+  {
+    "title": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "RSS: OpenAI News",
+    "summary_vn": "OpenAI mở văn phòng tại Toronto, Canada và tuyển dụng nhân lực địa phương, đồng thời nêu bật cách các công ty Canada ứng dụng AI vào quản lý tồn kho và xem xét tài liệu tài chính.",
+    "date": "2026-12-22T00:00:00"
   }
 ]

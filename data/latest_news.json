@@ -1,46 +1,46 @@
 {
-  "timestamp": "2026-12-22T06:56:55.685857",
-  "keywords": "EN: [AI, advanced AI capabilities, physicists, modeling the expanding universe, Standard Model simulation, game development, content creation, business teams, data analysis, cybersecurity, vulnerability research, reverse engineering, binary analysis]\nVN: [AI, khả năng AI tiên tiến, nhà vật lý, mô hình hóa vũ trụ đang giãn nở, mô phỏng Mô hình Chuẩn, phát triển game, sáng tạo nội dung, đội ngũ kinh doanh, phân tích số liệu, an ninh mạng, nghiên cứu lỗ hổng bảo mật, kỹ thuật đảo ngược, phân tích binary]\nMODELS: [OpenAI Voyager, GPT-Ada, GPT-6.3 Astra, GPT‑6.2 Cyber]\nBUSINESS: []",
+  "timestamp": "2026-12-24T06:35:09.603875",
+  "keywords": "EN: [AI, Animation, Editing, Agents, Alignment, Safety, Monitoring, Financial Services, Inventory Management, Document Review]\nVN: [AI, Hoạt hình, Chỉnh sửa, Tác nhân, Căn chỉnh, An toàn, Giám sát, Dịch vụ tài chính, Quản lý tồn kho, Xem xét tài liệu]\nMODELS: [GPT-6.3 Astra]\nBUSINESS: [OpenAI Office in Canada, Hiring in Canada]",
   "reports": [
     {
-      "title": "Introducing OpenAI Voyager",
-      "link": "https://openai.com/index/voyager",
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI Voyager là một chương trình mới cho phép các công ty và nhà nghiên cứu truy cập vào các khả năng AI tiên tiến để giải quyết các vấn đề lâu đời và đạt được kết quả đột phá.",
-      "date": "2026-12-21T14:00:00"
+      "summary_vn": "OpenAI giới thiệu cách nghệ sĩ sử dụng AI để tạo và chỉnh sửa animation, cho phép tùy chỉnh hoàn toàn. Công cụ này mở ra khả năng sáng tạo mới trong lĩnh vực hình ảnh động.",
+      "date": "2026-12-23T00:00:00"
     },
     {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "link": "https://openai.com/index/gpt-ada-physics",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Mô hình GPT-Ada đã hỗ trợ các nhà vật lý trong việc mô hình hóa vũ trụ đang giãn nở và tiến gần hơn đến việc mô phỏng Mô hình Chuẩn (Standard Model) trong thời gian thực, thể hiện khả năng ứng dụng trong nghiên cứu khoa học cơ bản.",
-      "date": "2026-12-21T06:00:00"
+      "summary_vn": "OpenAI đang nghiên cứu các hành vi sáng tạo và xã hội bất ngờ trong nhóm AI Agents, tập trung vào các vấn đề liên quan đến Alignment và kiểm soát.",
+      "date": "2026-12-23T00:00:00"
     },
     {
-      "title": "The next generation of game development",
-      "link": "https://openai.com/index/next-generation-game-development",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
       "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI đã sử dụng GPT-Ada để phát triển hai trò chơi trong vòng hai tuần, cho thấy tiềm năng của mô hình trong lĩnh vực phát triển game và sáng tạo nội dung.",
-      "date": "2026-12-21T05:44:00"
+      "summary_vn": "ChatGPT for Financial Services được nâng cấp với GPT-6.3 Astra, mang lại khả năng suy luận tài chính mạnh mẽ hơn, cải thiện tìm kiếm, công cụ sàng lọc công ty và dữ liệu tài chính mở rộng.",
+      "date": "2026-12-22T19:00:00"
     },
     {
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
       "source": "RSS: OpenAI News",
-      "summary_vn": "Hebbia đã đạt được kết quả chính xác với GPT-6.3 Astra, giúp các đội ngũ kinh doanh giảm thiểu thời gian phân tích số liệu và tập trung vào việc đánh giá ý nghĩa của chúng, mang lại giá trị kinh doanh rõ rệt.",
-      "date": "2026-12-21T00:00:00"
+      "summary_vn": "OpenAI giải thích phương pháp Safety Cases để đánh giá Alignment, Containment và Monitoring, quyết định thời điểm bắt đầu hoặc tạm dừng quá trình huấn luyện AI.",
+      "date": "2026-12-22T12:00:00"
     },
     {
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
       "source": "RSS: OpenAI News",
-      "summary_vn": "GPT-6.2 Cyber là mô hình an ninh mạng mới nhất của OpenAI, được thiết kế cho nghiên cứu lỗ hổng bảo mật và kỹ thuật đảo ngược binary, cung cấp khả năng phân tích chuyên sâu cho các chuyên gia an ninh mạng.",
-      "date": "2026-12-21T00:00:00"
+      "summary_vn": "OpenAI mở văn phòng tại Toronto, Canada và tuyển dụng nhân lực địa phương, đồng thời nêu bật cách các công ty Canada ứng dụng AI vào quản lý tồn kho và xem xét tài liệu tài chính.",
+      "date": "2026-12-22T00:00:00"
     }
   ],
   "debug_stats": {
-    "raw_total": 1487,
-    "duplicates": 0,
+    "raw_total": 1492,
+    "duplicates": 1,
     "final": 5
   }
 }
