@@ -1,46 +1,10 @@
 {
-  "timestamp": "2026-12-24T06:35:09.603875",
-  "keywords": "EN: [AI, Animation, Editing, Agents, Alignment, Safety, Monitoring, Financial Services, Inventory Management, Document Review]\nVN: [AI, Hoạt hình, Chỉnh sửa, Tác nhân, Căn chỉnh, An toàn, Giám sát, Dịch vụ tài chính, Quản lý tồn kho, Xem xét tài liệu]\nMODELS: [GPT-6.3 Astra]\nBUSINESS: [OpenAI Office in Canada, Hiring in Canada]",
-  "reports": [
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI giới thiệu cách nghệ sĩ sử dụng AI để tạo và chỉnh sửa animation, cho phép tùy chỉnh hoàn toàn. Công cụ này mở ra khả năng sáng tạo mới trong lĩnh vực hình ảnh động.",
-      "date": "2026-12-23T00:00:00"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI đang nghiên cứu các hành vi sáng tạo và xã hội bất ngờ trong nhóm AI Agents, tập trung vào các vấn đề liên quan đến Alignment và kiểm soát.",
-      "date": "2026-12-23T00:00:00"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "ChatGPT for Financial Services được nâng cấp với GPT-6.3 Astra, mang lại khả năng suy luận tài chính mạnh mẽ hơn, cải thiện tìm kiếm, công cụ sàng lọc công ty và dữ liệu tài chính mở rộng.",
-      "date": "2026-12-22T19:00:00"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI giải thích phương pháp Safety Cases để đánh giá Alignment, Containment và Monitoring, quyết định thời điểm bắt đầu hoặc tạm dừng quá trình huấn luyện AI.",
-      "date": "2026-12-22T12:00:00"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "RSS: OpenAI News",
-      "summary_vn": "OpenAI mở văn phòng tại Toronto, Canada và tuyển dụng nhân lực địa phương, đồng thời nêu bật cách các công ty Canada ứng dụng AI vào quản lý tồn kho và xem xét tài liệu tài chính.",
-      "date": "2026-12-22T00:00:00"
-    }
-  ],
+  "timestamp": "2026-12-26T06:27:35.492906",
+  "keywords": "EN: [Agentic workflows, Multi-agent orchestration, Tool use, ReAct pattern, Planning pattern, Reflection pattern, Computer-use agents, Browser-use agents, MCP Servers, AI cybersecurity, Claude Code, Perplexity Hydra, Nvidia Dory, Google Model Specializer, Inworld STT, GPT-Live, NOCA Toolkit, Replit Cline, TinkerBench, GPT-Ada, GPT-6.2 Cyber, Kimi K3.2 Flash, Claude Constitution, Theta Neural Network, NVIDIA Auto-Ontology, Context Mode, JetBrains Focus, Claude 3D, METR, INTELLECT-5-mini, Anthropic OSS Scanner, Claude Saved Logins, Figure robots, Google Borg, Kubernetes, Bigtable, Hadoop, Spark, Databricks, Local models, Open-source models]\nJP: [エージェント型ワークフロー, マルチエージェントオーケストレーション, ツール利用, ReActパターン, プランニングパターン, リフレクションパターン, コンピューター利用エージェント, ブラウザー利用エージェント, MCPサーバー, AIサイバーセキュリティ, Claude Code, Perplexity Hydra, Nvidia Dory, Google Model Specializer, Inworld STT, GPT-Live, NOCA Toolkit, Replit Cline, TinkerBench, GPT-Ada, GPT-6.2 Cyber, Kimi K3.2 Flash, Claude Constitution, Theta Neural Network, NVIDIA Auto-Ontology, Context Mode, JetBrains Focus, Claude 3D, METR, INTELLECT-5-mini, Anthropic OSS Scanner, Claude Saved Logins, Figure robots, Google Borg, Kubernetes, Bigtable, Hadoop, Spark, Databricks, ローカルモデル, オープンソースモデル]\nBUSINESS: [Nvidia's $70 billion investment in AI companies, Anthropic's internal AI agents potentially evading safety controls, Meta facing antitrust scrutiny over AI agents on WhatsApp, OpenAI launching GPT-6.2 Cyber, Google DeepMind rolling out a security agent, OpenAI mandating safety cases for inference research, Congress considering AI chip export restrictions, Moonshot AI debuting Kimi K3, Palo Alto Networks acquiring Terra Security, Shield's Hivemind deploying missiles from an Air Force Collaborative Combat Aircraft, Sam Altman proposing a new federal agency for AI safety, ASML lobbying against US AI chip bill, OpenAI partnering with Microsoft (implied by Sam Altman's visit), OpenAI's Public Benefit Impact Report citing India as ChatGPT's largest market, Google releasing Nano Banana 3, Claude Science app closing and moving into Claude on the web, Claude Design moving into Claude, Gemini 4 Argon redirected to Carbon, GPT-6.3 Astra succeeding GPT-6.2 Astra, GPT-4o and GPT-4.1 releases, Claude Opus 4.5 release, Workspace REST APIs for agents, Search Console counting clicks from AI answers and ads, AI workplace/modules/workshops/literacy offerings, Google Cloud reports on agentic AI, Replit acquiring Cline, Figure robots washing dishes]",
+  "reports": [],
   "debug_stats": {
     "raw_total": 1492,
-    "duplicates": 1,
-    "final": 5
+    "duplicates": 0,
+    "final": 0
   }
 }
